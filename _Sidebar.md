@@ -1,12 +1,27 @@
-- [Home](Home)
+### InvSafe Wiki
+
+- **Home**
+  - [Overview](Home)
+  - [Why InvSafe](Home#why-invsafe)
+
+### Getting Started
 - [Installation](Installation)
-- [Commands](Commands)
-- [Permissions](Permissions)
 - [Configuration](Configuration)
-- [Snapshots and Restore](Snapshots-and-Restore)
-- [Diff and Export](Diff-and-Export)
+- [Permissions](Permissions)
+
+### Core Systems
+- [Snapshots & Restore](Snapshots-and-Restore)
+- [Undo Safety Model](Snapshots-and-Restore#undo-safety)
+- [Diff & Export](Diff-and-Export)
 - [GUI](GUI)
+
+### Reference
+- [Commands](Commands)
 - [Data Storage](Data-Storage)
+
+### Help
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
+
+### Project
 - [Changelog](Changelog)
